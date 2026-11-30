@@ -1,20 +1,20 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.3.31",
+  "tag_name": "v0.3.32",
   "assets": [
     {
-      "name": "POF-Workbench-ECHO-0.3.31-portable.zip",
-      "size": 742881097,
-      "digest": "sha256:8892cdbf9b6d581b9675c169e95b13d998b9935823c3489550e60908adc1ad37",
-      "browser_download_url": "https://github.com/Baozi-Pei/POF-Releases/releases/download/v0.3.31/POF-Workbench-ECHO-0.3.31-portable.zip",
+      "name": "POF-Workbench-ECHO-0.3.32-portable.zip",
+      "size": 742879980,
+      "digest": "sha256:608bfa0676679d26d4be0242dbe82fb01eaa411112bd525a6bce72542613f2ba",
+      "browser_download_url": "https://github.com/Baozi-Pei/POF-Releases/releases/download/v0.3.32/POF-Workbench-ECHO-0.3.32-portable.zip",
       "state": "uploaded"
     },
     {
       "name": "POF-Workbench-Setup.exe",
-      "size": 688710657,
-      "digest": "sha256:9db1ea8a13ecc1975c7e95105f5b7310d59e0ef19311895f72caac705f02e650",
-      "browser_download_url": "https://github.com/Baozi-Pei/POF-Releases/releases/download/v0.3.31/POF-Workbench-Setup.exe",
+      "size": 688709857,
+      "digest": "sha256:c2d2216e40ff6e5cfb21cba6c5fb76febe51535be4bfd079c0f20e85e378d9a5",
+      "browser_download_url": "https://github.com/Baozi-Pei/POF-Releases/releases/download/v0.3.32/POF-Workbench-Setup.exe",
       "state": "uploaded"
     }
   ]

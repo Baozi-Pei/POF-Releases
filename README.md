@@ -1,51 +1,13 @@
-# Orbis
+# POF Workbench · Legacy updates
 
-Public product website, installers, updates and release notes. This repository does **not** contain the Orbis desktop application's source code.
+**[Orbis website](https://baozi-pei.github.io/Orbis/) · [Orbis repository](https://github.com/Baozi-Pei/Orbis) · [Workbench releases](https://github.com/Baozi-Pei/POF-Releases/releases)**
 
-## Website
+POF Workbench is now Orbis. Use the Orbis repository for documentation and new releases. This repository keeps existing downloads and automatic updates available for installed copies of POF Workbench.
 
-Visit **https://baozi-pei.github.io/POF-Releases/** for the product website and online manual. Download Windows packages from [the latest stable release](https://github.com/Baozi-Pei/POF-Releases/releases/latest).
+POF Workbench 已更名为 Orbis。请访问 [Orbis 官网](https://baozi-pei.github.io/Orbis/) 查看使用手册、工作台预览和下载说明。此仓库保留历史版本及旧版软件的更新服务。
 
-- Cinematic Mars imagery with original NASA credits and publication dates.
-- Actual Orbis interface previews for review, model selection, settings and batch detection.
-- English / Chinese language switch with saved preference.
-- Responsive layouts, keyboard navigation and reduced-motion support.
-- Downloads use a verified same-origin `downloads.json` snapshot, refreshed from the latest stable GitHub Release when its API is reachable. Drafts, incomplete uploads and zero-byte files are not advertised. Primary links download the installer directly, including when JavaScript is disabled.
-- Illustrated manuals in English and Chinese, online and in PDF.
-- English and Chinese architecture descriptions and manuals cover the current ECHO segmentation core, optional measured DEM context and saved inference-scale recipes. See [the architecture content notes](docs/echo-architecture.md).
+## Compatibility
 
-## Deploy to GitHub Pages
+Keep the repository name, historical release assets and `/POF-Releases/downloads.json` stable. Old clients check the installer URL, size and SHA-256 digest. For the transition release, publish the same verified installer here as `POF-Workbench-Setup.exe`. Keep the final bridge release available to users who update later. See the [migration checklist](https://github.com/Baozi-Pei/Orbis/blob/main/docs/releasing.md).
 
-1. Push this repository to `main`.
-2. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**.
-3. Run **Actions → Publish Orbis website**, or push a commit to `main`.
-
-The workflow tests release selection, stages only public website files and deploys to Pages. It does not upload the application source, test fixtures, local configuration or credentials.
-
-## Publish an application version
-
-Create a stable GitHub Release and attach the signed/verified Windows installer and, optionally, a portable ZIP. Recommended names:
-
-- `Orbis-Setup.exe`
-- `Orbis-0.4.1-portable.zip`
-
-The website resolves the release's asset URLs automatically. Publish an identical installer as `POF-Workbench-Setup.exe` for older clients. The desktop updater requires a tag such as `v0.4.1`, a version newer than the installed application, and the SHA-256 digest supplied by GitHub for the fully uploaded asset. No separate update JSON manifest is currently required. If GitHub has not supplied the digest yet, the application postpones the update.
-
-See [the release guide](docs/releasing.md) for the complete publishing checklist and the difference between application releases and website/manual updates.
-
-## Local preview and checks
-
-```shell
-python -m http.server 4173
-node --test release.test.mjs motion.test.mjs
-```
-
-Open `http://localhost:4173/`. A local HTTP server is required for browser ES modules.
-
-`qa.cjs` is an optional Playwright browser check. Install Playwright in your own development environment and set `POF_BROWSER_PATH` if necessary. Public deployments require no npm install or frontend build.
-
-## Credits
-
-See [image credits](credits.html), [design brief](docs/design-brief.md), [design system](docs/design-system.md) and [verification](docs/verification.md). NASA imagery is used with source attribution; its use does not imply NASA endorsement. Fonts and accompanying licenses are in `assets/`.
-
-Orbis is developed by **南方科技大学行星与人工智能实验室**.
+The Pages workflow redirects browser entry points to Orbis and leaves the machine-readable update feed and offline downloads intact.

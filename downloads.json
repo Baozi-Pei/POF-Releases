@@ -1,13 +1,13 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v0.4.5",
+  "tag_name": "v0.4.6",
   "assets": [
     {
       "name": "POF-Workbench-Setup.exe",
-      "size": 1147962998,
-      "digest": "sha256:a06f4aa64f77d12e707fd108a1999baceca508b792a63abf4c48747b04baa25a",
-      "browser_download_url": "https://github.com/Baozi-Pei/POF-Releases/releases/download/v0.4.5/POF-Workbench-Setup.exe",
+      "size": 1147978649,
+      "digest": "sha256:4655351f86a2602e40d986e9384e36d4fcc946440dae182ca73c591ec402dc2c",
+      "browser_download_url": "https://github.com/Baozi-Pei/POF-Releases/releases/download/v0.4.6/POF-Workbench-Setup.exe",
       "state": "uploaded"
     }
   ]
